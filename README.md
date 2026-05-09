@@ -1,2 +1,2 @@
-# my-first-project
-my first project
+# my_first_project
+Это мой первый проект
